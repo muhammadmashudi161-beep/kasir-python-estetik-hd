@@ -1,2 +1,3 @@
 # kasir-python-estetik-hd
-ngasir yang bagus dan elegan
+aplikasi kasir estetik
+
